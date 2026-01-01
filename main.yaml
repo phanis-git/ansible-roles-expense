@@ -1,0 +1,9 @@
+- name: "{{ component }} setup "
+  hosts: "{{ component }}"
+  connection: ssh 
+  become: yes
+  roles:
+  - "{{ component }}" 
+
+  # if we are using main.yaml we need to pass values in command while executing like below command
+  # ansible-playbook -i inventory.ini -e "component=database" main.yaml

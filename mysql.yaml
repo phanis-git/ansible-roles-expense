@@ -1,0 +1,6 @@
+- name: "Mysql setup for database"
+  hosts: database
+  connection: ssh 
+  become: yes
+  roles:
+  - mysql 
